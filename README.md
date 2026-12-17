@@ -61,12 +61,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1732-find-the-highest-altitude) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1732-find-the-highest-altitude) |
