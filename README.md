@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0053-maximum-subarray) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0918-maximum-sum-circular-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0918-maximum-sum-circular-subarray) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0053-maximum-subarray) |
 | [0238-product-of-array-except-self](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0724-find-pivot-index) |
+| [0918-maximum-sum-circular-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0918-maximum-sum-circular-subarray) |
 | [1480-running-sum-of-1d-array](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1732-find-the-highest-altitude) |
 ## Prefix Sum
@@ -78,4 +80,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0053-maximum-subarray) |
+| [0918-maximum-sum-circular-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0918-maximum-sum-circular-subarray) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
