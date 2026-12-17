@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0053-maximum-subarray) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Breadth-First Search
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0053-maximum-subarray) |
 | [0238-product-of-array-except-self](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1480-running-sum-of-1d-array) |
@@ -72,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1732-find-the-highest-altitude) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
