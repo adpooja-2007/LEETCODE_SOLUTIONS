@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -20,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -36,5 +39,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0100-same-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0111-minimum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
