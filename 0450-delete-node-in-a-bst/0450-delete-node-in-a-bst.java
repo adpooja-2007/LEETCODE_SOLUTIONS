@@ -15,12 +15,11 @@
  */
 class Solution {
     public int minimum(TreeNode root){
-        int minval = Integer.MAX_VALUE;
         TreeNode temp = root;
-        if(temp.left==null){
+        if(temp.left==null){ //if left is null...then the temp value is minimum
             return temp.val;
         }
-        return minimum(root.left);
+        return minimum(root.left); 
     }
     public TreeNode deleteNode(TreeNode root, int key) {
         if(root == null){ // for already empty root cant insert
@@ -37,12 +36,12 @@ class Solution {
             if(root.left == null){ // when left child is absent
                 return root.right;
             }
-            else if(root.right == null){
+            else if(root.right == null){// when the right child is absent 
                 return root.left;
             }
             else{
                 int min = minimum(root.right);
-                root.val = min;
+                root.val = min; // finding the minimum value
                 root.right = deleteNode(root.right, min);
             }
         }
