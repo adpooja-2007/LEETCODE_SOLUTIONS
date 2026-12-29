@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0029-divide-two-integers) |
 | [0070-climbing-stairs](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0509-fibonacci-number) |
 ## Recursion
@@ -168,4 +169,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0496-next-greater-element-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
