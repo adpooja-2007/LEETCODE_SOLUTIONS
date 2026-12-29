@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [0740-delete-and-earn](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0740-delete-and-earn) |
+| [0867-transpose-matrix](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0867-transpose-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0918-maximum-sum-circular-subarray) |
 | [1480-running-sum-of-1d-array](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1732-find-the-highest-altitude) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0463-island-perimeter) |
+| [0867-transpose-matrix](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0867-transpose-matrix) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -201,4 +203,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0541-reverse-string-ii](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0541-reverse-string-ii) |
+## Simulation
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
