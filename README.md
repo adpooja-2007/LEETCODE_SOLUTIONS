@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0012-integer-to-roman) |
 | [0496-next-greater-element-i](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
 | [0740-delete-and-earn](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0740-delete-and-earn) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0029-divide-two-integers) |
 | [0070-climbing-stairs](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0509-fibonacci-number) |
@@ -173,4 +175,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0029-divide-two-integers) |
+## String
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0012-integer-to-roman) |
 <!---LeetCode Topics End-->
