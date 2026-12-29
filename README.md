@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0012-integer-to-roman) |
+| [0389-find-the-difference](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
 | [0740-delete-and-earn](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0740-delete-and-earn) |
@@ -176,11 +177,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0029-divide-two-integers) |
+| [0389-find-the-difference](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0389-find-the-difference) |
 ## String
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0014-longest-common-prefix) |
+| [0389-find-the-difference](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0389-find-the-difference) |
 ## Trie
 |  |
 | ------- |
@@ -189,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0197-rising-temperature) |
+## Sorting
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
