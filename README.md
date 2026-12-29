@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0014-longest-common-prefix) |
 | [0389-find-the-difference](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0389-find-the-difference) |
+| [0541-reverse-string-ii](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0541-reverse-string-ii) |
 ## Trie
 |  |
 | ------- |
@@ -196,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0389-find-the-difference) |
+## Two Pointers
+|  |
+| ------- |
+| [0541-reverse-string-ii](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0541-reverse-string-ii) |
 <!---LeetCode Topics End-->
