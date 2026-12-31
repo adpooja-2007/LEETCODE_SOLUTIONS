@@ -209,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0867-transpose-matrix) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
