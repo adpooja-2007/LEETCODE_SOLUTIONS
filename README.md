@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0543-diameter-of-binary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0463-island-perimeter) |
 | [0543-diameter-of-binary-tree](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0543-diameter-of-binary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0145-binary-tree-postorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Binary Lifting
 |  |
 | ------- |
