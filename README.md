@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0560-subarray-sum-equals-k) |
+| [0561-array-partition](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0561-array-partition) |
 | [0724-find-pivot-index](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0724-find-pivot-index) |
 | [0740-delete-and-earn](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0740-delete-and-earn) |
 | [0867-transpose-matrix](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0867-transpose-matrix) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0389-find-the-difference) |
+| [0561-array-partition](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0561-array-partition) |
 ## Two Pointers
 |  |
 | ------- |
@@ -217,4 +219,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/adpooja-2007/LEETCODE_SOLUTIONS/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
